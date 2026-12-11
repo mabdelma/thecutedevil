@@ -615,5 +615,7 @@
   "game.si.ep.11.title": "Похороны трендов",
   "game.si.ep.11.place": "Малага",
   "game.si.ep.12.title": "Style Inferno: в эфире",
-  "game.si.ep.12.place": "Малага"
+  "game.si.ep.12.place": "Малага",
+  "game.sign.silence": "Тишина, пожалуйста",
+  "game.sign.showSet": "Style Inferno"
 }
