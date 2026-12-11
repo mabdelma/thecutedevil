@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Cute Devil game: art gallery (dev only)</title>
+<link rel="stylesheet" href="../../../css/tokens.css">
+<link rel="stylesheet" href="../../../css/game-art.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: var(--c-bg); color: var(--c-text); }
+  body.dark { --c-bg: #06122B; --c-text: #FFF4E6; }
+  header { padding: 12px 20px; position: static; background: var(--c-bg); z-index: 5; border-bottom: 1px solid var(--c-line); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  header h1 { font-size: 16px; margin: 0; }
+  header a, header button { font-size: 13px; color: inherit; }
+  section { padding: 12px 20px 24px; border-bottom: 1px solid var(--c-line); }
+  section h2 { font-size: 15px; margin: 4px 0 10px; text-transform: uppercase; letter-spacing: .06em; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+  .cell { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 6px 4px; border: 1px dashed var(--c-line-strong); border-radius: 6px; min-width: 70px; }
+  .cell.dark { background: #06122B; color: #FFF4E6; }
+  .cell small { font-size: 11px; opacity: .75; white-space: nowrap; }
+  .stage { display: flex; align-items: flex-end; justify-content: center; }
+  .stage > svg { display: block; height: auto; }
+  .floor { border-bottom: 2px solid currentColor; }
+  .scene { position: relative; overflow: hidden; border: 1px solid var(--c-line-strong); }
+  .scene > svg, .scene .layer > svg { position: absolute; left: 0; top: 0; display: block; }
+  .scene .placed { position: absolute; }
+  .scene .placed > svg { display: block; width: 100%; height: 100%; }
+  .grid-ui .cell svg { width: 48px; height: 48px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Game art gallery</h1>
+  <a href="?">all</a><a href="?only=chars">characters</a><a href="?only=props">props</a><a href="?only=scenes">scenes</a><a href="?only=ui">ui</a><a href="?only=r2cast">r2 cast</a><a href="?only=wardrobe">wardrobe</a><a href="?only=r2props">r2 props</a><a href="?only=r2scenes">r2 scenes</a>
+  <button type="button" id="bg">toggle dark</button>
+</header>
+<main id="app"></main>
+<script type="module" src="./gallery.js"></script>
+</body>
+</html>

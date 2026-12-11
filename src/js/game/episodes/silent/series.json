@@ -1,0 +1,21 @@
+{
+  "id": "silent",
+  "order": 1,
+  "talking": false,
+  "title": "game.series.silent.title",
+  "tag": "game.series.silent.tag",
+  "episodes": [
+    { "n": 1, "id": "ep01", "title": "game.ep.1.title", "place": "game.ep.1.place" },
+    { "n": 2, "id": "ep02", "title": "game.ep.2.title", "place": "game.ep.2.place" },
+    { "n": 3, "id": "ep03", "title": "game.ep.3.title", "place": "game.ep.3.place" },
+    { "n": 4, "id": "ep04", "title": "game.ep.4.title", "place": "game.ep.4.place" },
+    { "n": 5, "id": "ep05", "title": "game.ep.5.title", "place": "game.ep.5.place" },
+    { "n": 6, "id": "ep06", "title": "game.ep.6.title", "place": "game.ep.6.place" },
+    { "n": 7, "id": "ep07", "title": "game.ep.7.title", "place": "game.ep.7.place" },
+    { "n": 8, "id": "ep08", "title": "game.ep.8.title", "place": "game.ep.8.place" },
+    { "n": 9, "id": "ep09", "title": "game.ep.9.title", "place": "game.ep.9.place" },
+    { "n": 10, "id": "ep10", "title": "game.ep.10.title", "place": "game.ep.10.place" },
+    { "n": 11, "id": "ep11", "title": "game.ep.11.title", "place": "game.ep.11.place" },
+    { "n": 12, "id": "ep12", "title": "game.ep.12.title", "place": "game.ep.12.place" }
+  ]
+}

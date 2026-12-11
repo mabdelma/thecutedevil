@@ -30,6 +30,7 @@ const NAV = [
   { key: 'shop', href: 'shop.html', label: 'nav.shop', hint: 'nav.shopHint' },
   { key: 'story', href: 'story.html', label: 'nav.story', hint: 'nav.storyHint' },
   { key: 'contact', href: 'contact.html', label: 'nav.contact', hint: 'nav.contactHint' },
+  { key: 'play', href: 'play.html', label: 'nav.play', hint: 'nav.playHint' },
 ];
 const HELP = [
   { href: 'faq.html', label: 'footer.link.faq' },
@@ -44,7 +45,7 @@ const LEGAL = [
 ];
 const THEME_KEYS = { cream: 'theme.cream', red: 'theme.red', purple: 'theme.purple', blue: 'theme.blue' };
 
-const PAGE_TO_NAV = { shop: 'shop', product: 'shop', story: 'story', contact: 'contact' };
+const PAGE_TO_NAV = { shop: 'shop', product: 'shop', story: 'story', contact: 'contact', play: 'play' };
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 /** A translated text node holder: prints the string now and can be re-translated in place later. */
 const tx = (key) => `data-i18n="${key}">${esc(t(key))}`;

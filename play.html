@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" class="no-js" data-theme="cream">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="game.meta.title">Play · The Cute Devil</title>
+<meta name="description" content="The Cute Devil, the game: a silent comic adventure. Walk the hero through his first day in Málaga and choose how he reacts. No puzzles, no game over." data-i18n-attr="content:game.meta.description">
+<meta name="author" content="Mohamed Khedr Mohamed Abdelmaged">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<script>(function(d){d.classList.remove('no-js');d.classList.add('js');try{var t=localStorage.getItem('tcd:theme');if(t)d.setAttribute('data-theme',t)}catch(e){}try{var L='en zh es fr ar pt ru de ja hi it'.split(' '),s=location.search,q=(s.match(/[?&]lang=([a-zA-Z]{2})/)||[])[1],c=[q],l='en',i,k;try{c.push(localStorage.getItem('tcd:lang'))}catch(e){}c=c.concat(navigator.languages||[navigator.language]);for(i=0;i<c.length;i++){k=String(c[i]||'').toLowerCase().slice(0,2);if(L.indexOf(k)>-1){l=k;break}}d.lang=l;d.dir=l==='ar'?'rtl':'ltr';if(l!=='en'||/[?&]pseudo=1/.test(s)){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},2500)}}catch(e){}})(document.documentElement)</script>
+<link rel="stylesheet" href="./src/css/tokens.css">
+<link rel="stylesheet" href="./src/css/base.css">
+<link rel="stylesheet" href="./src/css/motion.css">
+<link rel="stylesheet" href="./src/css/game.css">
+</head>
+<body data-page="play">
+<a class="u-skip" href="#main" data-i18n="shell.skip">Skip to content</a>
+<header data-shell="header"><a href="index.html">the cute devil</a> <a href="shop.html">shop</a></header>
+<main id="main" class="gm-main">
+  <h1 class="u-sr" data-i18n="game.meta.h1">The Cute Devil: the game</h1>
+  <section class="gm" data-game data-lenis-prevent data-i18n-attr="aria-label:game.meta.region" aria-label="The game">
+    <div class="gm-loading">
+      <div class="gm-loading__mark" data-logo></div>
+      <p class="gm-loading__text" data-i18n="game.ui.loading">opening the comic…</p>
+      <p class="gm-loading__fail" data-i18n="game.ui.failed">The game could not start in this browser. The shop and the story still work.</p>
+    </div>
+    <noscript><p class="gm-noscript">The game needs JavaScript. The shop and the story work without it.</p></noscript>
+  </section>
+
+  <section class="c-section gm-about" aria-labelledby="gm-about-h">
+    <div class="c-container gm-about__grid">
+      <header class="u-stack">
+        <p class="c-eyebrow" data-i18n="game.about.eyebrow">how it plays</p>
+        <h2 id="gm-about-h" data-i18n-html="game.about.title">a comic <span class="u-accent">you walk through.</span></h2>
+      </header>
+      <ul class="gm-about__list">
+        <li data-i18n="game.about.item1">No puzzles and no game over. The story always moves on.</li>
+        <li data-i18n="game.about.item2">You choose how he reacts. Every choice is a different joke.</li>
+        <li data-i18n="game.about.item3">Find hidden moments. Replay to see the other jokes.</li>
+        <li data-i18n="game.about.item4">Keyboard, mouse or touch. Sound is off until you turn it on.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer data-shell="footer"></footer>
+<script type="module" src="./src/js/app.js"></script>
+<script type="module" src="./src/js/game/boot.js"></script>
+</body>
+</html>

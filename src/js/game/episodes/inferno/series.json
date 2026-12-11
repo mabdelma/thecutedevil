@@ -1,0 +1,81 @@
+{
+  "id": "inferno",
+  "order": 2,
+  "talking": true,
+  "title": "game.series.inferno.title",
+  "tag": "game.series.inferno.tag",
+  "episodes": [
+    {
+      "n": 1,
+      "id": "si01",
+      "title": "game.si.ep.1.title",
+      "place": "game.si.ep.1.place"
+    },
+    {
+      "n": 2,
+      "id": "si02",
+      "title": "game.si.ep.2.title",
+      "place": "game.si.ep.2.place"
+    },
+    {
+      "n": 3,
+      "id": "si03",
+      "title": "game.si.ep.3.title",
+      "place": "game.si.ep.3.place"
+    },
+    {
+      "n": 4,
+      "id": "si04",
+      "title": "game.si.ep.4.title",
+      "place": "game.si.ep.4.place"
+    },
+    {
+      "n": 5,
+      "id": "si05",
+      "title": "game.si.ep.5.title",
+      "place": "game.si.ep.5.place"
+    },
+    {
+      "n": 6,
+      "id": "si06",
+      "title": "game.si.ep.6.title",
+      "place": "game.si.ep.6.place"
+    },
+    {
+      "n": 7,
+      "id": "si07",
+      "title": "game.si.ep.7.title",
+      "place": "game.si.ep.7.place"
+    },
+    {
+      "n": 8,
+      "id": "si08",
+      "title": "game.si.ep.8.title",
+      "place": "game.si.ep.8.place"
+    },
+    {
+      "n": 9,
+      "id": "si09",
+      "title": "game.si.ep.9.title",
+      "place": "game.si.ep.9.place"
+    },
+    {
+      "n": 10,
+      "id": "si10",
+      "title": "game.si.ep.10.title",
+      "place": "game.si.ep.10.place"
+    },
+    {
+      "n": 11,
+      "id": "si11",
+      "title": "game.si.ep.11.title",
+      "place": "game.si.ep.11.place"
+    },
+    {
+      "n": 12,
+      "id": "si12",
+      "title": "game.si.ep.12.title",
+      "place": "game.si.ep.12.place"
+    }
+  ]
+}
